@@ -12,3 +12,9 @@
 - Drafted EIN (SS-4) workup in `documents/ein/ss-4-workup.md` with responsible party placeholders, entity data, filing method steps, and post-issuance actions; marked the EIN task complete.
 - Drafted IRS 1023-EZ eligibility checklist in `documents/irs/1023-ez-eligibility-checklist.md` capturing thresholds, excluded activities, required inputs, and branch to full 1023 if ineligible; marked the EZ checklist task complete. Open items: confirm receipts/assets projections, activity exclusions, and final determination.
 - Drafted North Carolina charity registration steps in `documents/compliance/charity-registration-nc.md`, covering exemption check, required attachments, portal vs paper filing, fees, renewals, disclosures, and open items (exemption determination, agent/address, projections, renewal tracking); marked the NC registration task complete.
+
+## 2026-12-03
+- Added a MACHINE CHECK-IN HOOK section to repo-local `start.ai`.
+- Added `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` (copied from fishdan-terraform main).
+- Spec: `.specify/specs/002-machine-checkin-hook.md`.
+
